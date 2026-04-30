@@ -1,0 +1,48 @@
+# Dependencias
+node_modules/
+
+# Build de producción
+dist/
+dist-ssr/
+
+# TypeScript build cache (proyectos referenciados)
+*.tsbuildinfo
+
+# Artefactos generados al compilar vite.config.ts con tsc -b
+vite.config.d.ts
+vite.config.js
+
+# Cache de Vite y herramientas
+.vite/
+*.local
+
+# Coverage de tests
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+*.log
+
+# Editor / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
